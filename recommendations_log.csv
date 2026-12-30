@@ -211,4 +211,5 @@ date,league,home_team,away_team,odds_over,kickoff_local,result,total_goals,check
 2026-12-21,ENGLAND: PREMIER LEAGUE 2,Sunderland U21,Fulham U21,1.19,21:00,postponed,,2026-12-22
 2026-12-27,ASIA: AFC CHAMPIONS LEAGUE,Al Nassr,Al Wasl,1.39,18:00,over,3,2026-12-28
 2026-12-27,MALAYSIA: SUPER LEAGUE,Kelantan Red Warrior,Melaka FC,1.38,15:00,over,4,2026-12-28
-2026-12-29,GAMBIA: GFA LEAGUE,Team Rhino,Medina United,2.65,18:00,pending,,
+2026-12-29,GAMBIA: GFA LEAGUE,Team Rhino,Medina United,2.65,18:00,under,0,2026-12-30
+2026-12-30,GAMBIA: GFA LEAGUE,Falcons,Real Banjul,2.62,18:00,pending,,
